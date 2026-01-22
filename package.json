@@ -59,7 +59,7 @@
     "jest": "^29.7.0",
     "langs": "^2.0.0",
     "libxmljs2": "^0.32.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "luxon": "^3.3.0",
     "markdown-include": "^0.4.3",
     "mockdate": "^3.0.5",
